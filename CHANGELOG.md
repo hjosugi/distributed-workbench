@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2-alpha.1 - 2026-12-26
+
+- Updated Vite to 8.3.7 in pgplay-recipes to fix a critical advisory.
+
 ## 0.2.0 - 2026-09-24
 
 - Added the software architect roadmap: 53 topics with executable labs, Python/JavaScript/Java/Go catalog APIs, and container checks (`apps/software-architect-roadmap`).
